@@ -1,0 +1,19 @@
+name: Linux commands
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Run linux commands
+        run: |
+          pwd
+          ls
+          date
+          temp
+
